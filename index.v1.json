@@ -86,6 +86,22 @@
               "sha256": "1db682e22a2a35853017ebb3aefa7861b04f72b2b937e5f7bc597ed5a55b1a53"
             }
           }
+        },
+        {
+          "version": "0.1.5",
+          "min_core_version": "0.1.4",
+          "signer_key_id": "a64e91912f4107644f580368f7023d8d0d25b627e0a2407893d3baf0c7b3d4ea",
+          "tag": "nexora.filedock-v0.1.5",
+          "icon": {
+            "name": "nexora-filedock.svg",
+            "sha256": "44e53f577b8b08b95e7cef49b5e94a545fe6fbe427d4867ca36a32d7fe59b0c8"
+          },
+          "assets": {
+            "x86_64-unknown-linux-gnu": {
+              "name": "nexora-filedock-0.1.5-linux-x86_64.nxp",
+              "sha256": "6c8419745f528b1d9893f10b1fc0824728b281edcae16bccde53174d7a8517af"
+            }
+          }
         }
       ]
     },
@@ -140,6 +156,22 @@
             "x86_64-unknown-linux-gnu": {
               "name": "nexora-authdock-0.1.4-linux-x86_64.nxp",
               "sha256": "a3491b9be6fa56a12238bd7247678551054ff5cf9b2eee8a24a78b6b72ef5048"
+            }
+          }
+        },
+        {
+          "version": "0.1.5",
+          "min_core_version": "0.1.7",
+          "signer_key_id": "a64e91912f4107644f580368f7023d8d0d25b627e0a2407893d3baf0c7b3d4ea",
+          "tag": "nexora.authdock-v0.1.5",
+          "icon": {
+            "name": "nexora-authdock.svg",
+            "sha256": "5699b4a0831182f3d84285ebcac02315aea85e5882386301a84f51c3280826c7"
+          },
+          "assets": {
+            "x86_64-unknown-linux-gnu": {
+              "name": "nexora-authdock-0.1.5-linux-x86_64.nxp",
+              "sha256": "62fceb207757be5e4aebd085c5955bebbda92526cf2a71baea0fe9d7fbdf8d4d"
             }
           }
         }
