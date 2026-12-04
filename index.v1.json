@@ -230,6 +230,22 @@
               "sha256": "762ad4c2ffd83a514a296272097d185bdd2bf5c5d817ffee684b242100b34a03"
             }
           }
+        },
+        {
+          "version": "0.1.1",
+          "min_core_version": "0.1.9",
+          "signer_key_id": "a64e91912f4107644f580368f7023d8d0d25b627e0a2407893d3baf0c7b3d4ea",
+          "tag": "nexora.notifydock-v0.1.1",
+          "icon": {
+            "name": "nexora-notifydock.svg",
+            "sha256": "6812b5e53f7c62211ce7324e063528e1b1451ceefdb2335307b01633a0cad53b"
+          },
+          "assets": {
+            "x86_64-unknown-linux-gnu": {
+              "name": "nexora-notifydock-0.1.1-linux-x86_64.nxp",
+              "sha256": "91fec4917f0179a137144a8a3d727c064db1a83f07253329c0da6cfe1fec4873"
+            }
+          }
         }
       ]
     }
