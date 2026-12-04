@@ -102,6 +102,22 @@
               "sha256": "6c8419745f528b1d9893f10b1fc0824728b281edcae16bccde53174d7a8517af"
             }
           }
+        },
+        {
+          "version": "0.1.6",
+          "min_core_version": "0.1.9",
+          "signer_key_id": "a64e91912f4107644f580368f7023d8d0d25b627e0a2407893d3baf0c7b3d4ea",
+          "tag": "nexora.filedock-v0.1.6",
+          "icon": {
+            "name": "nexora-filedock.svg",
+            "sha256": "44e53f577b8b08b95e7cef49b5e94a545fe6fbe427d4867ca36a32d7fe59b0c8"
+          },
+          "assets": {
+            "x86_64-unknown-linux-gnu": {
+              "name": "nexora-filedock-0.1.6-linux-x86_64.nxp",
+              "sha256": "610ea60328c7abdd92aa9043b19e2d0d456b6c956c5f94d4b3937d7f6ea8f4d9"
+            }
+          }
         }
       ]
     },
@@ -172,6 +188,46 @@
             "x86_64-unknown-linux-gnu": {
               "name": "nexora-authdock-0.1.5-linux-x86_64.nxp",
               "sha256": "62fceb207757be5e4aebd085c5955bebbda92526cf2a71baea0fe9d7fbdf8d4d"
+            }
+          }
+        },
+        {
+          "version": "0.1.7",
+          "min_core_version": "0.1.9",
+          "signer_key_id": "a64e91912f4107644f580368f7023d8d0d25b627e0a2407893d3baf0c7b3d4ea",
+          "tag": "nexora.authdock-v0.1.7",
+          "icon": {
+            "name": "nexora-authdock.svg",
+            "sha256": "5699b4a0831182f3d84285ebcac02315aea85e5882386301a84f51c3280826c7"
+          },
+          "assets": {
+            "x86_64-unknown-linux-gnu": {
+              "name": "nexora-authdock-0.1.7-linux-x86_64.nxp",
+              "sha256": "493c7939bb7da44cb4a19fd173c4b727aa54a0a670d8582f92fbaed2d21c9029"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "nexora.notifydock",
+      "name": "Nexora NotifyDock",
+      "description": "将 Nexora 插件事件通过 HTTPS Webhook、邮件或 Bark 发送通知。",
+      "publisher": "Nexora",
+      "releases": [
+        {
+          "version": "0.1.0",
+          "min_core_version": "0.1.9",
+          "signer_key_id": "a64e91912f4107644f580368f7023d8d0d25b627e0a2407893d3baf0c7b3d4ea",
+          "tag": "nexora.notifydock-v0.1.0",
+          "icon": {
+            "name": "nexora-notifydock.svg",
+            "sha256": "6812b5e53f7c62211ce7324e063528e1b1451ceefdb2335307b01633a0cad53b"
+          },
+          "assets": {
+            "x86_64-unknown-linux-gnu": {
+              "name": "nexora-notifydock-0.1.0-linux-x86_64.nxp",
+              "sha256": "762ad4c2ffd83a514a296272097d185bdd2bf5c5d817ffee684b242100b34a03"
             }
           }
         }
